@@ -1,0 +1,7 @@
+device: auto
+num_devices: 1
+max_steps: 20
+batch_size: 4
+mixed_precision: false
+num_workers: 0
+notes: "Single-device smoke test. Use CPU/cuda/auto via CLI override."

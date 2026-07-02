@@ -1,0 +1,29 @@
+model_type: vla
+action_dim: 14
+state_dim: 14
+image_size: 64
+decode_video: false
+image_key: observation.images.head
+image_keys: null
+obs_horizon: 1
+action_horizon: 20
+hidden_dim: 64
+num_layers: 1
+camera_fusion: attention
+max_views: 4
+vlm:
+  model_name_or_path: /mnt/oss_models/vla_jepa/Qwen3-VL-2B-Instruct
+  load_real_model: false
+  freeze: true
+  torch_dtype: bfloat16
+  device_map: null
+action_head: act
+train:
+  batch_size: 2
+  lr: 0.0002
+  weight_decay: 0.0
+  grad_clip: 1.0
+  mixed_precision: false
+  save_dir: outputs/vla
+  log_every: 5
+  save_every: 50

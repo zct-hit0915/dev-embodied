@@ -1,0 +1,22 @@
+model_type: diffusion_policy
+action_dim: 14
+state_dim: 14
+image_size: 64
+decode_video: false
+image_key: observation.images.head
+image_keys: null
+obs_horizon: 1
+action_horizon: 20
+hidden_dim: 64
+camera_fusion: mean
+max_views: 4
+num_diffusion_steps: 32
+train:
+  batch_size: 4
+  lr: 0.0003
+  weight_decay: 0.0
+  grad_clip: 1.0
+  mixed_precision: false
+  save_dir: outputs/dp
+  log_every: 5
+  save_every: 50

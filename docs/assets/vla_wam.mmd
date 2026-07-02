@@ -1,0 +1,10 @@
+flowchart LR
+  Img[multi-camera images] --> VLM[Qwen3-VL adapter or tiny fallback]
+  Lang[language] --> VLM
+  State[state] --> Fuse[VLA fusion]
+  VLM --> Fuse
+  Fuse --> Head[MLP/ACT/DP/AR action head]
+  Head --> Actions[action chunk]
+  Fuse --> WM[latent world model]
+  Actions --> WM
+  WM --> Future[predicted future latent]

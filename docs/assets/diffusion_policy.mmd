@@ -1,0 +1,8 @@
+flowchart LR
+  A0[clean action chunk a0] --> Noise[add DDPM noise]
+  T[timestep t] --> Noise
+  Obs[image/state/text condition] --> C[condition encoder]
+  Noise --> Den[Denoiser Transformer]
+  C --> Den
+  T --> Den
+  Den --> E[predicted noise eps_hat]

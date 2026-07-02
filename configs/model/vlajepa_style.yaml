@@ -1,0 +1,10 @@
+model_type: vlajepa_style
+state_dim: 14
+action_dim: 14
+hidden_dim: 128
+mask_ratio: 0.5
+prediction_horizon: 4
+train:
+  batch_size: 8
+  lr: 0.0003
+  save_dir: outputs/jepa

@@ -1,0 +1,27 @@
+model_type: wam
+action_dim: 14
+state_dim: 14
+image_size: 64
+decode_video: false
+image_key: observation.images.head
+image_keys: null
+obs_horizon: 1
+action_horizon: 20
+hidden_dim: 64
+num_layers: 1
+camera_fusion: attention
+max_views: 4
+world_loss_weight: 0.2
+wan:
+  model_name_or_path: /mnt/oss_models/wan/small
+  load_real_model: false
+  freeze: true
+train:
+  batch_size: 4
+  lr: 0.0003
+  weight_decay: 0.0
+  grad_clip: 1.0
+  mixed_precision: false
+  save_dir: outputs/wam
+  log_every: 5
+  save_every: 50

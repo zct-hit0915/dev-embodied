@@ -1,0 +1,9 @@
+flowchart LR
+  I[image: BxVx3xHxW] --> CNN[SimpleCNN + camera fusion]
+  S[state: BxDs] --> SP[State projection]
+  T[text prompt] --> TE[TinyText/Qwen3-VL]
+  CNN --> F[Fusion MLP]
+  SP --> F
+  TE --> F
+  F --> D[Transformer decoder queries]
+  D --> A[action chunk: BxHxDa]

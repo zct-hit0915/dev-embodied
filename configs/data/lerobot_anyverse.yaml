@@ -1,0 +1,13 @@
+data_root: /mnt/oss_data/anyverse_robochallenge/
+max_episodes: 16
+observation_horizon: 1
+action_horizon: 20
+image_size: 64
+normalize_action: true
+normalize_state: true
+default_prompt: "Perform the manipulation task."
+decode_video: false
+image_key: observation.images.head
+# Use "all" or a comma-separated list, e.g. "head,left_wrist,right_wrist".
+image_keys: null
+stats_cache: dataset_statistics.json

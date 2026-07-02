@@ -1,0 +1,8 @@
+device: auto
+num_devices: 4
+launcher: torchrun
+torchrun_args:
+  nproc_per_node: 4
+mixed_precision: true
+num_workers: 4
+notes: "PPU/GPU training template. Reduce per-device batch size if memory is tight."
